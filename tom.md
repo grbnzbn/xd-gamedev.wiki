@@ -8,3 +8,8 @@
 * Psuedo-meeting today to further flush out ideas
 * Worked on some ambient horror sounds for the game
 * Started working on some preliminary intro music for the game
+
+[05.02.17]
+* Did some research into horror style music composition
+* Flushed out a potential intro theme to the game
+* Finished the first few videos into the rogue unity tutorial, which we are using as a foundation for our game
