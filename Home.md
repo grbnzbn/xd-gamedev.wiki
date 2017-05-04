@@ -1,13 +1,21 @@
 ## Documentation Guide
 To edit/add to your daily log, click on your name in the sidebar to the right and select edit which should be somewhere in the top right corner.
 
-### For Daily Logs:
+#### For Daily Logs:
 Always include a date: [MM.DD.YY]
 Logs can consist of bullet points indicated things done or descriptions of issues/obstacles encountered.
 
-### For Weekly Logs:
+#### For Weekly Logs:
 Date: [MM.DD.YY]
 Name: [...Description...]
+
+## Roles:
+Alex Pham: Programming/QA
+Christian Kim: Programming/QA
+Daniel Gamboa: Project Management/Design/Art/Programming/QA
+Kevin Grossi: Design/Programming/QA
+Mark Ilog: Design/Art/Programming/QA
+Tom Lundeberg: Sound/Design/Programming/QA
 
 ## Final Program Description:
 You will work together in teams of 5-6 people to develop your own video game using the Unity Game Engine
@@ -42,29 +50,11 @@ What to turn in:
 Blackboard
 - Copy of your Documentations to Blackboard (can be zipped if need be as well)
 
-## Roles:
-Alex Pham:
-* Programming/QA
-
-Christian Kim:
-* Programming/QA
-
-Daniel Gamboa:
-* Project Management
-* Design
-* Art
-* Programming/QA
-
-Kevin Grossi:
-* Design
-* Programming/QA
-
-Mark Ilog:
-* Design
-* Art
-* Programming/QA
-
-Tom Lundeberg:
-* Sound
-* Design
-* Programming/QA
+## Grading
+ Mixture of group and individual grades
+ Group grades are same for all group members
+ Group game grade (35%)
+ Technical writing (35%)
+ Class presentations (5%)
+ Individual grades distinguish group members
+ Individual game grade (25%) - Based on documentation, presentation, and log of work done.
