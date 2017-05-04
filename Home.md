@@ -1,8 +1,4 @@
-Welcome to the xd-gamedev wiki!
-
-All documentation and journals should go here.
-
-### Guide
+## Documentation Guide
 To edit/add to your daily log, click on your name in the sidebar to the right and select edit which should be somewhere in the top right corner.
 
 ### For Daily Logs:
