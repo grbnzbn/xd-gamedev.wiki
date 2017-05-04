@@ -1,7 +1,7 @@
-### Weekly Log
+### Weekly Reports
 * [Everyone](https://github.com/xd-gamedev/wiki/weekly)
 
-### Daily Logs
+### Daily Progress Logs
 * [Alex](https://github.com/grbnzbn/xd-gamedev/wiki/alex)
 * [Christian](https://github.com/grbnzbn/xd-gamedev/wiki/christian)
 * [Daniel](https://github.com/grbnzbn/xd-gamedev/wiki/daniel)
@@ -10,4 +10,8 @@
 * [Tom](https://github.com/grbnzbn/xd-gamedev/wiki/tom)
 
 ### Documentation
-TBD
+* [Concept Document]
+* [Gameplay Specification]
+* [Design/Architecture Specification]
+* [Post Mortem]
+* [Game Manual]
