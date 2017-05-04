@@ -1,8 +1,13 @@
 Daily Game Dev Log:
 
 [04.24.17] 
+- Exchanged information for communication
+- Joined discord server as our primary means of communication amongst team members
 
 [04.25.17]
+- Planned first discord meeting
+- Began drafting ideas for game genre/design/concept
+- Began planning out various aspects of the game development timeline
 
 [04.26.17]
 - Had first discord meeting discussing various aspects of the project
@@ -26,3 +31,15 @@ Daily Game Dev Log:
 - A possible solution would be to focus on one unique aspect of the game similar to how Titan Souls focused on its battle mechanic being a bow with one arrow that must be retrieved in order to combat bosses.
 
 [05.01.17]
+- Worked on timeline for deadlines and milestones
+
+[05.02.17]
+- Held discord meeting
+
+[05.03.17]
+- Studied for CS 470 Midterm
+- Finalized team member roles
+- Expanded Wiki documentation
+- Researched and provided game design documents of popular games as a resource for team members
+
+[05.04.17]
