@@ -51,10 +51,10 @@ Blackboard
 - Copy of your Documentations to Blackboard (can be zipped if need be as well)
 
 ## Grading
- Mixture of group and individual grades
- Group grades are same for all group members
- Group game grade (35%)
- Technical writing (35%)
- Class presentations (5%)
- Individual grades distinguish group members
- Individual game grade (25%) - Based on documentation, presentation, and log of work done.
++ Mixture of group and individual grades
++ Group grades are same for all group members
++ Group game grade (35%)
++ Technical writing (35%)
++ Class presentations (5%)
++ Individual grades distinguish group members
++ Individual game grade (25%) - Based on documentation, presentation, and log of work done.
