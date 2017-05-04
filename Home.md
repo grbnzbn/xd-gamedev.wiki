@@ -46,3 +46,29 @@ What to turn in:
 Blackboard
 - Copy of your Documentations to Blackboard (can be zipped if need be as well)
 
+## Roles:
+Alex Pham:
+* Programming/QA
+
+Christian Kim:
+* Programming/QA
+
+Daniel Gamboa:
+* Project Management
+* Design
+* Art
+* Programming/QA
+
+Kevin Grossi:
+* Design
+* Programming/QA
+
+Mark Ilog:
+* Design
+* Art
+* Programming/QA
+
+Tom Lundeberg:
+* Sound
+* Design
+* Programming/QA
