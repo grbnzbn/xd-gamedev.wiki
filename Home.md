@@ -51,6 +51,7 @@ Blackboard
 - Copy of your Documentations to Blackboard (can be zipped if need be as well)
 
 ## Grading
+#### Grading Policy
 + Mixture of group and individual grades
 + Group grades are same for all group members
 + Group game grade (35%)
@@ -58,3 +59,53 @@ Blackboard
 + Class presentations (5%)
 + Individual grades distinguish group members
 + Individual game grade (25%) - Based on documentation, presentation, and log of work done.
+#### Game Grade
++ Group grade reflects the game quality:
+A - Bug-free, Fun-to-play
+B - Complete and playable
+C - Complete but unplayable
+D/F - Serious Delinquencies
++ Individual grade represents contribution:
+>Group - Visionary, group MVP
+=Group - Good attitude, hard worker
+<Group - Produced negative work
+D/F - Abandoned the group
+
+## Documentation
+
+### Pre-Production
+* Concept Document
+** Describes the basic idea behind your game
+** Communicates core vision without too many details
+
+* Gameplay Specification
+** Thorough overview of your gameplay
+** Include formal design elements shown in class
+
+### Sprint
+* Report
+** Outlines upcoming sprint
+** Reflects on previous sprint
+
+* Progress Log Reports
+** Reporting progress
+
+### Detailed Specifications
+* Architecture Specification
+** Outline of your software organization
+** Used to distribute tasks to programmers
+
+* Design Specification
+** Outline of design vision
+** Also includes technical details of asset handling
+** Used to help designers work together
+
+### Release
+* Game Manual
+** Concise description of gameplay
+** Instructions on how to play the game
+** Story and other material to improve the setting
+
+* Postmortem
+** Honest reassessment of what happened
+** What went right; what went wrong
