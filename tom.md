@@ -13,3 +13,12 @@
 * Did some research into horror style music composition
 * Flushed out a potential intro theme to the game
 * Finished the first few videos into the rogue unity tutorial, which we are using as a foundation for our game
+
+[05.03.17]
+* Spent today studying for this class's midterm
+
+[05.05.17]
+* Got through most of the programmatic elements of the rogue unity tutorial
+
+[05.06.17]
+* Finished the rest of the rogue unity tutorial
