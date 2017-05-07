@@ -8,8 +8,8 @@
 [05.03.17]    
     
 [05.04.17]     
-*Worked on the 2d Roguelike Tutorial again. Finished the moving object script, destructible walls, and player animator controller.    
+* Worked on the 2d Roguelike Tutorial again. Finished the moving object script, destructible walls, and player animator controller.    
 [05.05.17]
      
 [05.06.17]     
-*Finished the 2d Roguelike Tutorial. 
+* Finished the 2d Roguelike Tutorial. 
