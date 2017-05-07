@@ -5,9 +5,12 @@
 [05.02.17]   
 * Worked on the 2D Roguelike tutorial. Finished the tile prefabs and level generation parts. The board manager and game manager were the most interesting to do.   
 * Research about top down games: Movement implementation.  
-[05.03.17]      
+
+[05.03.17]  
+    
 [05.04.17]     
 * Worked on the 2d Roguelike Tutorial again. Finished the moving object script, destructible walls, and player animator controller.    
+
 [05.05.17]
     
 [05.06.17]     
