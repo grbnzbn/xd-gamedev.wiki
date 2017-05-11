@@ -8,6 +8,7 @@
 * Research about top down games: Movement implementation.  
 
 [05.03.17]  
+*  Researched for movement and watched tutorial.
     
 [05.04.17]     
 * Worked on the 2d Roguelike Tutorial again. Finished the moving object script, destructible walls, and player animator controller.    
