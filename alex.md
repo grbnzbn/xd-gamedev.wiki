@@ -16,3 +16,6 @@
     
 [05.06.17]     
 * Finished the 2d Roguelike Tutorial. 
+
+[05.10.17]   
+* Started working on player movement. States and sprites animations.   
