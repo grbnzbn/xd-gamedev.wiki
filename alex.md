@@ -20,3 +20,6 @@
 
 [05.10.17]   
 * Started working on player movement. States and sprites animations.   
+
+[05.11.17]    
+* Finished player movement and got the camera to follow the player. 
