@@ -18,7 +18,10 @@
 * Spent today studying for this class's midterm
 
 [05.05.17]
-* Got through most of the programmatic elements of the rogue unity tutorial
+* Spent the whole day working on unity tutorials. Got through most of the programmatic elements of the rogue unity tutorial
 
 [05.06.17]
 * Finished the rest of the rogue unity tutorial
+
+[5.12.17]
+* Finished working on the 2D RPG movement tutorial
