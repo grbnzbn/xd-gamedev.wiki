@@ -10,12 +10,12 @@ Date: [MM.DD.YY]
 Name: [...Description...]
 
 ## Roles:
-Alex Pham: Programming/QA
-Christian Kim: Programming/QA
-Daniel Gamboa: Project Management/Design/Art/Programming/QA
-Kevin Grossi: Design/Programming/QA
-Mark Ilog: Design/Art/Programming/QA
-Tom Lundeberg: Sound/Design/Programming/QA
+* Alex Pham: Programming/QA
+* Christian Kim: Programming/QA
+* Daniel Gamboa: Project Management/Design/Art/Programming/QA
+* Kevin Grossi: Design/Programming/QA
+* Mark Ilog: Design/Art/Programming/QA
+* Tom Lundeberg: Sound/Design/Programming/QA
 
 ## Final Program Description:
 You will work together in teams of 5-6 people to develop your own video game using the Unity Game Engine
@@ -60,17 +60,20 @@ Blackboard
 + Individual grades distinguish group members
 + Individual game grade (25%) - Based on documentation, presentation, and log of work done.
 #### Game Grade
+```
 + Group grade reflects the game quality:
 A - Bug-free, Fun-to-play
 B - Complete and playable
 C - Complete but unplayable
 D/F - Serious Delinquencies
+```
+```
 + Individual grade represents contribution:
 >Group - Visionary, group MVP
 =Group - Good attitude, hard worker
 <Group - Produced negative work
 D/F - Abandoned the group
-
+```
 ## Documentation
 
 ### Pre-Production
