@@ -77,6 +77,7 @@ D/F - Abandoned the group
 ## Documentation
 
 ### Pre-Production
+```
 * Concept Document
 ** Describes the basic idea behind your game
 ** Communicates core vision without too many details
@@ -84,16 +85,18 @@ D/F - Abandoned the group
 * Gameplay Specification
 ** Thorough overview of your gameplay
 ** Include formal design elements shown in class
-
+```
 ### Sprint
+```
 * Report
 ** Outlines upcoming sprint
 ** Reflects on previous sprint
 
 * Progress Log Reports
 ** Reporting progress
-
+```
 ### Detailed Specifications
+```
 * Architecture Specification
 ** Outline of your software organization
 ** Used to distribute tasks to programmers
@@ -102,8 +105,9 @@ D/F - Abandoned the group
 ** Outline of design vision
 ** Also includes technical details of asset handling
 ** Used to help designers work together
-
+```
 ### Release
+```
 * Game Manual
 ** Concise description of gameplay
 ** Instructions on how to play the game
@@ -112,3 +116,4 @@ D/F - Abandoned the group
 * Postmortem
 ** Honest reassessment of what happened
 ** What went right; what went wrong
+```
