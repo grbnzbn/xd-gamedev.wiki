@@ -25,3 +25,12 @@
 
 [5.12.17]
 * Finished working on the 2D RPG movement tutorial
+
+[5.13.17]
+* Met with the group today to work out some of the fundamentals and flush out the rest of our game concept
+* Worked on composing some of the soundtrack samples to be used in our game
+* Compiled some of the sound effects we will be using in our game
+
+[5.14.17]
+* Did some research into 2D lighting (and lack thereof)
+* Spent some time cleaning up the soundtrack samples based on feedback from group mates
