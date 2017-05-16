@@ -23,3 +23,13 @@
 
 [05.11.17]    
 * Finished first version of player movement and got the camera to follow the player. 
+
+[05.12.17]    
+
+[05.13.17]    
+* Met up as a group and worked out the rest of design and assigned new tasks. Got collision detection figured out. Working on maps.
+
+[05.14.17]   
+
+[05.15.17]   
+* Looked for more sprites and looked up how to do warping.
