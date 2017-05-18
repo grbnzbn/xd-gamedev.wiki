@@ -34,3 +34,7 @@
 [5.14.17]
 * Did some research into 2D lighting (and lack thereof)
 * Spent some time cleaning up the soundtrack samples based on feedback from group mates
+
+[5.16.17]
+* Compiled more of the sound FX for us to use
+* Prototype my puzzle room
