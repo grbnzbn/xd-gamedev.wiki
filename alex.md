@@ -33,3 +33,20 @@
 
 [05.15.17]   
 * Looked for more sprites and looked up how to do warping.
+
+[05.16.17]   
+*  Started the first stage level design, looked at which tiles to use.
+*  Familiarized myself with Tiled map editor to properly make stages look better.
+
+[05.17.17]   
+*  Level design of the first contact of an enemy, and finished collision for the current two stages. 
+*  Searched on how to do stairs.
+
+[05.18.17]   
+*  Finished current stages and added an extra room with collision.
+
+[05.19.17]    
+*  Started importing stages to Tiled and finished warping from one stage to another.
+*  Have to do warping for other stages.
+
+[05.20.17]
