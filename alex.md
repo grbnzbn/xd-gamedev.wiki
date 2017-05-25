@@ -50,3 +50,16 @@
 *  Have to do warping for other stages.
 
 [05.20.17]
+
+[05.21.17]
+*  Finished working on warping for other stages.   
+
+[05.22.17]
+
+[05.23.17]
+*  Met up with group to talk more about what we need to do this week. 
+*  Working on fading.
+
+[05.24.17]
+* Finished working on fading.
+* Do warping in the backwards direction.
