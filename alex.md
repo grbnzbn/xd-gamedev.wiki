@@ -63,3 +63,12 @@
 [05.24.17]
 * Finished working on fading.
 * Do warping in the backwards direction.
+
+[05.25.17]    
+* Finished warping in both directions.
+
+[05.26.17]   
+
+
+[05.27.17]   
+* Helped apply screen fading and warping to the main project. 
