@@ -11,10 +11,10 @@ Name: [...Description...]
 
 ## Roles:
 * Alex Pham: Programming/QA
-* Christian Kim: Programming/QA
+* Christian Kim: Programming/Sound/QA
 * Daniel Gamboa: Project Management/Design/Art/Programming/QA
 * Kevin Grossi: Design/Programming/QA
-* Mark Ilog: Design/Art/Programming/QA
+* Mark Ilog: Design/Programming/QA
 * Tom Lundeberg: Sound/Design/Programming/QA
 
 ## Final Program Description:
