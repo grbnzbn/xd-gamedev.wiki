@@ -38,3 +38,19 @@
 [5.16.17]
 * Compiled more of the sound FX for us to use
 * Prototype my puzzle room
+
+[5.21.17]
+* Met with Mark today to assess progress
+* Worked on Pause and Intro tracks for the game
+
+[5.23.17]
+* Group meet to assess progress and outline goals for the week
+
+[5.24.17]
+* Added more sound FX based on our meeting and compiled all the sound assets together
+
+[5.29.17]
+* Met with the group to work on a demoable version of the game
+* Balanced and normalized some of the FX in the game
+* Worked on clipping/looping/balancing all of the last minute FX that we needed
+* Composed a simple boss track
