@@ -30,3 +30,28 @@
 + More messing with code from the tutorial
 + Discussed possible dates for a "sprint" day
 
+[05.13.17]
++ Met with group to work on project
++ Obtained material needed to work on sound tracks
++ Solidified details of the game
+
+[05.15.17]
++ Worked on soundtrack used when player dies (game over soundtrack)
++ Listened to different game sounds for some inspiration
+
+[05.16.17]
++ Watched tutorials on sound design and production
++ Tried to create sounds used in Zelda
+
+[05.19.17]
++ Researched RayCasting
+
+[05.21.17]
++ Met with group to work on project
++ Made soundtracks used throughout the game
+
+[05.24.17]
++ Started working on ending credit soundtrack
+
+[05.25.17]
++ Credit soundtrack completed
