@@ -1,5 +1,5 @@
 4/25/17- 
-	-Planned first meeting on discord
+	<br>-Planned first meeting on discord
 
 4/26/17- 
 	-Started learning basics of unity
