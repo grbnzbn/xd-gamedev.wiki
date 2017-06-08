@@ -52,7 +52,7 @@
 * Kevin Grossi - Implementation of more levels
 * Mark Ilog - More enemy AI and other mechanics
 * Tom Lundeberg - More sound effects, music, gameplay
-### Reflection: This week our goal was to get closer to our final product. This made us pretty hopeful in the outcome of our work as it seemed to be pretty good. This encouraged us to work even hard and even longer hours.
+### Reflection: This week our goal was to get closer to our final product. This made us pretty hopeful in the outcome of our work as it seemed to be pretty good. This encouraged us to work even harder and even longer hours.
 
 ## 6) Week 10 [5/28 - 6/3]
 ### Goals: Polish things up and make it presentable
