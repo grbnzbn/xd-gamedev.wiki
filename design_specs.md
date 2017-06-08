@@ -1,28 +1,40 @@
-Game Design Document
-```
-1.	GAME DESCRIPTION
-  a.	Design Goals
-  b.	Influences & Sources
-  c.	Target Market (?)
-2.	FUNCTIONAL SPECIFICATIONS
-  a.	Game Mechanics
-  i.	Core Gameplay
-  ii.	Game Flow
-  iii.	Characters/Units
-  iv.	Gameplay Elements
-  v.	Game Physics and Statistics
-  vi.	Artificial Intelligence
-3.	USER INTERFACE
-  a.	Flowchart
-4.	ART AND VIDEO
-  a.	Overall Goals
-5.	SOUND AND MUSIC
-  a.	Overall Goals
-6.	STORY
-  a.	Player Characters
-  b.	Secondary Characters
+TOWARDS THE LIGHT
+A Game For PC
+Copyright 2017 Project XD
 
 
+[INTRODUCTION]
+
+I. GENERAL INFORMATION
+
+II. DETAILED GAME DESCRIPTION
+
+Basic Concept – 
+
+Background Story –
+
+Objective – The objective of the game is to inevitably 
+
+Gameplay – 
 
 
-```
+Describe the A.I.
+What is the planned interface?
+What is the planned perspective?
+What is the basic interactive structure?
+What is the “heart” of the gameplay?
+How does multi-player work?
+How difficult is the game?
+How long will it take the average player to complete?
+
+III. OTHER ASPECTS OF THE PRODUCT DESIGN
+
+Characters –
+Simple/Multi player? Are there other key characters?
+
+License Exploitation –
+
+World – 
+
+Controls –
+
