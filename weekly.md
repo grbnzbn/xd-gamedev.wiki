@@ -34,35 +34,36 @@
 ### Reflection:
 * This week, we started to pick up the pace and started to work on the actual gameplay. We discussed what our goals and plans were for this game. We also discussed how we wanted to implement the game. Through the meeting that occurred this week, roles were finalized.
 ## 4) Week 8 [5/14 - 5/20]
-### Goals: Work on individual tasks. Give update to team members. Discord Meeting and possible another sprint.
+### Goals: Work on individual tasks. Give update to team members. Discord Meeting and possible another sprint. Finish enemy designs.
 ### Tasks:
-* Alex Pham - 
-* Christian Kim
-* Daniel Gamboa
-* Kevin Grossi
-* Mark Ilog
-* Tom Lundeberg
-### Reflection:
+* Alex Pham - Work on warping and fine tuning movement
+* Christian Kim - Work on amazing music
+* Daniel Gamboa - Design on specific levels/rooms and choosing assets
+* Kevin Grossi - Implementation of levels/rooms
+* Mark Ilog - Implementation of some enemy mechanics
+* Tom Lundeberg - Work on sound effects and music
+### Reflection: This week, we worked more on the development of our individual parts. Development seemed smoother from here on out as we got more into the groove of things. The roles we had, we all seemed to enjoy them, so work it didn't feel too bad.
 ## 5) Week 9 [5/21 - 5/27]
-### Goals:
+### Goals: Put pieces together to have a better representation of final product, choose final assets
 ### Tasks:
-* Alex Pham
-* Christian Kim
-* Daniel Gamboa
-* Kevin Grossi
-* Mark Ilog
-* Tom Lundeberg
-### Reflection:
+* Alex Pham - Work on player controls
+* Christian Kim - Work on music and some gameplay
+* Daniel Gamboa - Work on design of enemies and dungeon layout
+* Kevin Grossi - Implementation of more levels
+* Mark Ilog - More enemy AI and other mechanics
+* Tom Lundeberg - More sound effects, music, gameplay
+### Reflection: This week our goal was to get closer to our final product. This made us pretty hopeful in the outcome of our work as it seemed to be pretty good. This encouraged us to work even hard and even longer hours.
+
 ## 6) Week 10 [5/28 - 6/3]
-### Goals:
+### Goals: Polish things up and make it presentable
 ### Tasks:
-* Alex Pham
-* Christian Kim
-* Daniel Gamboa
-* Kevin Grossi
-* Mark Ilog
-* Tom Lundeberg
-### Reflection:
+* Alex Pham - Work on polishing up scripts and fixing bugs
+* Christian Kim - Final drafts of music as well as other assets
+* Daniel Gamboa - Working on making sure everything meshes well with one another
+* Kevin Grossi - Cleaning up levels and making them look nicer
+* Mark Ilog - Fixing bugs and make a pseudo boss
+* Tom Lundeberg - Final drafts of sound effects and mechanics
+### Reflection: We got to the point of just polishing the game so that made us feel pretty good as the product was for the most part what we wanted it to be. The fact that we had a goal and got to basically what we wanted to get to without many very difficult obstacles made us pretty happy.
 
 ## TEMPLATE:
 ```
