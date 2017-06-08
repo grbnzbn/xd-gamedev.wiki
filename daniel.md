@@ -1,6 +1,5 @@
 Daily Game Dev Log:
 
-=============================================================== WEEK 5 
 [04.24.17] 
 - Exchanged information for communication
 - Joined discord server as our primary means of communication amongst team members
@@ -27,7 +26,6 @@ Daily Game Dev Log:
 [04.29.17]
 - Watched and worked through the first 3 parts of the 14 part unity 2d roguelike tutorial
 
-=============================================================== WEEK 6 
 [04.30.17]
 - Discussed with peers about whether the idea of an adventure/horror genre game would be any good. It was suggested that we forget about the horror idea since it is difficult to carry over into 2d without it feeling "cheap".
 - A possible solution would be to focus on one unique aspect of the game similar to how Titan Souls focused on its battle mechanic being a bow with one arrow that must be retrieved in order to combat bosses.
@@ -54,7 +52,7 @@ Daily Game Dev Log:
 
 [05.05.17]
 - Planned a code sprint day
-=============================================================== WEEK 7 
+
 [05.08.17]
 - Worked on Unity tutorial
 
@@ -77,27 +75,30 @@ Daily Game Dev Log:
 - Fleshed out puzzle design ideas
 - Set up unity project in github?
 
-=============================================================== WEEK 8 
-
-=============================================================== WEEK 9 
 [05.21.17]
 - Met up with group at the Library from 3-9
 - Simplified player animator controller
 - Began process of finalizing dungeon tilesets
+
 [05.24.17]
 - Approved all BGM and SFX created by team members
+
 [05.25.17]
 - Continued to create more assets required for animations and to polish dungeon tilesets
+
 [05.26.17]
 - Switched to new tileset for dungeon since the last one wasn't nearly as dynamic in design possibilities
+
 [05.27.17]
 - Started to remake all already made maps
-============================================================== WEEK 10 
+
 [05.28.17]
 - Continued to create maps 
+
 [05.29.17]
 - Held a 20 hour code sprint to complete whatever was left of the game
 - Completed final maps
 - Finalized Dungeon Layout
+
 [05.30.17]
 -Turned in final product
